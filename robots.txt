@@ -35,6 +35,8 @@ User-agent: CCBot
 Disallow: /
 
 User-agent: cohere-training-data-crawler
+User-agent: cohere-ai
+User-agent: Coherebot
 Disallow: /
 
 User-agent: AhrefsBot
